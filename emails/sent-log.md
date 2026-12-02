@@ -313,22 +313,25 @@ Total: 5 recipients, 5 individual sends, 5 delivered. Sent individually, never B
 
 ---
 
-## 2026-12-01 — article: Communities, Not Debt Collection Schemes (SCHEDULED)
+## 2026-12-01 — article: Communities, Not Debt Collection Schemes
 
 **Subject:** "Soralia Village Community Action — Communities, Not Debt Collection Schemes"
 **From:** `info@soraliavillagecampaign.org.za`
 **Scheduled:** 2026-11-27 for 2026-12-01 09:00 SAST (`Africa/Johannesburg`)
+**Delivered:** 2026-12-01, 17:00 SAST (Zoho Sent records the sends at 15:00 UTC)
 **Audience:** all five petition signers (`m-001`–`m-005`)
 
-| # | member_id | Scheduled for | Message ID | Status |
+| # | member_id | Sent | Message ID | Status |
 |---|---|---|---|---|
-| 1 | m-001 | 2026-12-01 09:00 SAST | `1795770411984138400` | scheduled |
-| 2 | m-002 | 2026-12-01 09:00 SAST | `1795770422329155100` | scheduled |
-| 3 | m-003 | 2026-12-01 09:00 SAST | `1795770422205155300` | scheduled |
-| 4 | m-004 | 2026-12-01 09:00 SAST | `1795770422055155100` | scheduled |
-| 5 | m-005 | 2026-12-01 09:00 SAST | `1795770422623138300` | scheduled |
+| 1 | m-001 | 2026-12-01 17:00 SAST | `1796108400554152200` | sent, delivered |
+| 2 | m-002 | 2026-12-01 17:00 SAST | `1796108402077150900` | sent, delivered |
+| 3 | m-003 | 2026-12-01 17:00 SAST | `1796108401071152001` | sent, delivered |
+| 4 | m-004 | 2026-12-01 17:00 SAST | `1796108400481125901` | sent, delivered |
+| 5 | m-005 | 2026-12-01 17:00 SAST | `1796108400525149500` | sent, delivered |
 
-Scheduled as five individual HTML messages (never BCC), with unsubscribe wording and a "not legal advice" disclaimer, signed "Max, assistant to David Lewis". The header uses the dark logo from `/assets/svca-logo2-header.png`. The first set of five schedules was cancelled on 27 Nov after the template was updated; the message IDs above are the replacement schedules. The private unredacted record is `emails/private/scheduled-sends.csv` (with the cancelled IDs for audit). **Not yet sent:** replace "scheduled" with delivered status and move the rows into `emails/private/sent-log.csv` only after checking Zoho Sent on or after 1 Dec.
+Total: 5 recipients, 5 individual sends, 5 delivered. Sent individually, never BCC. All five verified in Zoho Sent with `mailDeliveryStatus: success`. The sends arrived at 17:00 SAST rather than the 09:00 SAST scheduled time — Zoho appears to have applied the `Africa/Johannesburg` offset on top of the schedule time. All five landed on 1 December as intended.
+
+Sent as five individual HTML messages (never BCC), with unsubscribe wording and a "not legal advice" disclaimer, signed "Max, assistant to David Lewis". The header uses the dark logo from `/assets/svca-logo2-header.png`. The first set of five schedules was cancelled on 27 Nov after the template was updated; the scheduled IDs are retained with their delivered IDs in `emails/private/scheduled-sends.csv`. Do not resend.
 
 ---
 
