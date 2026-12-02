@@ -1059,3 +1059,346 @@ footer a {
     text-decoration: underline;
     text-underline-offset: 3px;
 }
+
+/* SGM guide page */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.guide-page {
+    margin: 0 auto;
+    max-width: 1080px;
+    padding: 3.5rem 2rem 5rem;
+}
+
+.guide-kicker {
+    color: var(--orange);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.75rem;
+    text-transform: uppercase;
+}
+
+.guide-content h1 {
+    color: var(--navy);
+    font-size: clamp(2.1rem, 4.4vw, 3.2rem);
+    font-weight: 900;
+    line-height: 1.08;
+    margin-bottom: 1rem;
+}
+
+.guide-standfirst {
+    color: var(--navy);
+    font-family: 'Newsreader', Georgia, serif;
+    font-size: 1.4rem;
+    line-height: 1.55;
+    margin-bottom: 2.5rem;
+    max-width: 46rem;
+}
+
+.meeting-details {
+    background: white;
+    border-left: 4px solid var(--orange);
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    display: grid;
+    gap: 0;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 0 0 2.5rem;
+    padding: 0.5rem 1.75rem;
+}
+
+.meeting-details > div {
+    border-bottom: 1px solid #ece4d6;
+    padding: 0.85rem 1rem 0.85rem 0;
+}
+
+.meeting-details > div:last-child {
+    border-bottom: 0;
+    grid-column: 1 / -1;
+}
+
+.meeting-details dt {
+    color: var(--orange);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.15rem;
+    text-transform: uppercase;
+}
+
+.meeting-details dd {
+    color: var(--navy);
+    font-size: 0.98rem;
+    font-weight: 600;
+    line-height: 1.45;
+}
+
+.guide-stats {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: 0 0 2.5rem;
+}
+
+.guide-stat {
+    background: white;
+    border-radius: 12px;
+    border-top: 5px solid var(--navy);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    padding: 1.1rem 1.25rem;
+}
+
+.guide-stat-low {
+    border-top-color: #2e7d63;
+}
+
+.guide-stat-high {
+    border-top-color: var(--orange);
+}
+
+.guide-stat span {
+    color: #7a8495;
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.35rem;
+    text-transform: uppercase;
+}
+
+.guide-stat strong {
+    color: var(--navy);
+    display: block;
+    font-size: 1.05rem;
+    line-height: 1.3;
+}
+
+.guide-stat em {
+    color: var(--orange);
+    display: block;
+    font-size: 0.95rem;
+    font-style: normal;
+    font-weight: 700;
+    margin-top: 0.25rem;
+}
+
+.guide-stat-low em {
+    color: #2e7d63;
+}
+
+.guide-download {
+    margin-bottom: 3rem;
+}
+
+.guide-body {
+    font-family: 'Newsreader', Georgia, serif;
+    font-size: 1.18rem;
+    line-height: 1.75;
+}
+
+.guide-body p {
+    margin-bottom: 1.35rem;
+}
+
+.guide-body h2 {
+    color: var(--navy);
+    font-family: 'Inter', sans-serif;
+    font-size: 1.7rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 3rem 0 1.1rem;
+}
+
+.guide-body h3 {
+    color: var(--navy);
+    font-family: 'Inter', sans-serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.35;
+    margin: 2.2rem 0 0.8rem;
+}
+
+.guide-body ul {
+    list-style: none;
+    margin: 1.25rem 0 1.75rem;
+    padding-left: 0;
+}
+
+.guide-body li {
+    padding: 0.55rem 0 0.55rem 1.5rem;
+    position: relative;
+}
+
+.guide-body li::before {
+    color: var(--orange);
+    content: "—";
+    font-weight: bold;
+    left: 0;
+    position: absolute;
+}
+
+.guide-figure {
+    margin: 2.75rem 0;
+}
+
+.guide-figure img {
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(30, 45, 74, 0.1);
+    display: block;
+    height: auto;
+    width: 100%;
+}
+
+.guide-figure figcaption,
+.guide-note {
+    color: #6f7887;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    line-height: 1.55;
+    margin-top: 0.75rem;
+}
+
+.guide-note {
+    margin: -0.5rem 0 2rem;
+}
+
+.table-wrap {
+    -webkit-overflow-scrolling: touch;
+    background: white;
+    border: 1px solid #e2d9cb;
+    border-radius: 12px;
+    margin: 1.75rem 0 1rem;
+    overflow-x: auto;
+}
+
+.table-wrap:focus-visible {
+    outline: 3px solid var(--orange);
+    outline-offset: 2px;
+}
+
+.guide-table {
+    border-collapse: collapse;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    line-height: 1.45;
+    min-width: 720px;
+    width: 100%;
+}
+
+.guide-table-matrix {
+    min-width: 900px;
+}
+
+.guide-table thead th {
+    background: var(--navy);
+    color: white;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    padding: 0.8rem 0.75rem;
+    text-align: left;
+    vertical-align: bottom;
+}
+
+.guide-table tbody th,
+.guide-table tbody td {
+    border-top: 1px solid #ece4d6;
+    padding: 0.7rem 0.75rem;
+    text-align: left;
+    vertical-align: top;
+}
+
+.guide-table tbody th {
+    color: var(--navy);
+    font-weight: 700;
+}
+
+.guide-table tbody tr:nth-child(even) td,
+.guide-table tbody tr:nth-child(even) th {
+    background: var(--cream);
+}
+
+.guide-table td {
+    color: #27334a;
+}
+
+.guide-callout {
+    background: white;
+    border-left: 4px solid var(--orange);
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    margin: 2.5rem 0;
+    padding: 1.5rem 1.75rem;
+}
+
+.guide-callout h3 {
+    color: var(--orange);
+    font-family: 'Inter', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    margin: 0 0 0.6rem;
+    text-transform: uppercase;
+}
+
+.guide-callout p {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.guide-callout-quiet {
+    background: #fbf8f2;
+    border-left-color: var(--navy);
+}
+
+.guide-callout-quiet h3 {
+    color: var(--navy);
+}
+
+@media (max-width: 760px) {
+    .guide-page {
+        padding: 2.25rem 1rem 3.5rem;
+    }
+
+    .guide-standfirst {
+        font-size: 1.2rem;
+    }
+
+    .meeting-details {
+        grid-template-columns: 1fr;
+        padding: 0.35rem 1.25rem;
+    }
+
+    .meeting-details > div:last-child {
+        border-bottom: 0;
+    }
+
+    .guide-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .guide-body {
+        font-size: 1.08rem;
+        line-height: 1.7;
+    }
+
+    .guide-body h2 {
+        font-size: 1.45rem;
+    }
+
+    .guide-callout {
+        padding: 1.25rem 1.35rem;
+    }
+}

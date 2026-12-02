@@ -22,6 +22,7 @@ GROUPS = [
         ("/csos-statement-518015.html", "Statement on 518015", "csos-statement-518015.html"),
     ]),
     ("documents", "Documents", [
+        ("/sgm-guide.html", "SGM Guide", "sgm-guide.html"),
         ("/charter.html", "Charter", "charter.html"),
         ("/article.html", "Article", "article.html"),
         ("/communities-not-debts.html", "Communities, Not Debts", "communities-not-debts.html"),
