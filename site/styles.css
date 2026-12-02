@@ -1402,3 +1402,82 @@ footer a {
         padding: 1.25rem 1.35rem;
     }
 }
+
+/* Item 9.2 member note */
+.note-points {
+    counter-reset: note;
+    list-style: none;
+    margin: 0 0 2.5rem;
+    padding: 0;
+}
+
+.note-points > li {
+    counter-increment: note;
+    margin-bottom: 2.25rem;
+    padding-left: 3.1rem;
+    position: relative;
+}
+
+.note-points > li::before {
+    background: var(--navy);
+    border-radius: 50%;
+    color: white;
+    content: counter(note);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    height: 2rem;
+    left: 0;
+    position: absolute;
+    top: 0.15rem;
+    width: 2rem;
+}
+
+.note-points h2 {
+    font-size: 1.3rem;
+    margin: 0 0 0.6rem;
+}
+
+.note-points p:last-child {
+    margin-bottom: 0;
+}
+
+.note-asks {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.note-asks li {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    padding: 0.45rem 0 0.45rem 1.4rem;
+    position: relative;
+}
+
+.note-asks li::before {
+    color: var(--orange);
+    content: "\2192";
+    left: 0;
+    position: absolute;
+}
+
+@media (max-width: 760px) {
+    .note-points > li {
+        padding-left: 2.6rem;
+    }
+
+    .note-points > li::before {
+        height: 1.7rem;
+        width: 1.7rem;
+        font-size: 0.85rem;
+    }
+
+    .note-points h2 {
+        font-size: 1.15rem;
+    }
+}
