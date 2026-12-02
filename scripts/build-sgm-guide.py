@@ -455,6 +455,13 @@ body(
     "described here so members can see the whole field, but only the three schedules under Item 9.2 are "
     "before the meeting for approval.",
 )
+rich(doc, [("What a “schedule” is. ", True), (
+    "Each of the three is what the notice calls a Special Levy Schedule: a named vendor, its hardware, and the "
+    "monthly Special Levy and contract term that go with it. Approving one is not a vote on sub-metering in "
+    "principle. It does three things at once — it selects that vendor and that equipment, it fixes the levy "
+    "and the term, and it gives the committee the mandate to place the order and impose the levy. The agenda "
+    "offers no separate vote on the principle, and no option under which the vendor or the price stays open.",
+    False)])
 
 h2(doc, "Option 1 — WaterWatch keypad / CIU purchase")
 rich(doc, [("Cost. ", True), (
@@ -745,7 +752,8 @@ rich(doc, [("What the option actually fixes. ", True), (
     "Sub-metering — PMD, WaterWatch or RDT — fixes household billing and arrears. Bulk alternative supply "
     "from Decentral lowers the cost per kilolitre across the estate. They are complementary: the strongest "
     "financial case in this guide combines the two, and the meeting should be clear whether it is approving "
-    "one schedule, or a schedule plus a mandate to pursue bulk supply.", False)])
+    "one priced option — one vendor, one levy, one term — or that option plus a mandate to pursue bulk "
+    "supply.", False)])
 
 callout(
     doc,
@@ -765,13 +773,19 @@ callout(
          "was received and the date the pack was issued. If the alternatives will not be put to a vote, ask "
          "that they at least be recorded in the minutes as tabled.", False),
         ("\nAsk whether the decision should be split — and remember that it can always be moved. ", True),
-        ("A member may move to divide Item 9.2: decide the sub-metering schedule now, and send bulk supply to "
-         "a special general meeting on at least fourteen days’ written notice, once the terms have been "
-         "answered in writing and independently reviewed. If the meeting will not divide the item, a member "
-         "may move to defer Item 9.2 as a whole to a date certain. Moving the point is not refusing the water "
-         "fix. A grant of rights over the common property for ten years needs a 75% special resolution and "
-         "the City’s written consent in any event, and that cannot be done properly in one evening from a "
-         "one-page summary. Proxies stay valid for an adjournment under clause 14.3.", False),
+        ("A member may move to divide Item 9.2: decide which of the three tabled options, if any, is approved "
+         "on 15 December, and send bulk supply to a special general meeting on at least fourteen days’ written "
+         "notice, once the terms have been answered in writing and independently reviewed. If the meeting will "
+         "not divide the item, a member may move to defer Item 9.2 as a whole to a date certain. Moving the "
+         "point is not refusing the water fix. A grant of rights over the common property for ten years needs "
+         "a 75% special resolution and the City’s written consent in any event, and that cannot be done "
+         "properly in one evening from a one-page summary. Proxies stay valid for an adjournment under "
+         "clause 14.3.", False),
+        ("\nIf neither will be moved. ", True),
+        ("A member who wants sub-metering but is not persuaded by any of the three prices has nothing on this "
+         "ballot to vote for except against. The constructive fallback is a motion approving sub-metering in "
+         "principle, and directing the committee to bring back a compliant comparison — including the "
+         "bulk-supply option — to a meeting properly noticed for it.", False),
     ],
 )
 
