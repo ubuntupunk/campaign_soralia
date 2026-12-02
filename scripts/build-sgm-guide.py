@@ -293,10 +293,17 @@ def callout(doc, title, chunks, fill=CREAM_HEX, bar=ORANGE_HEX):
     p2.paragraph_format.line_spacing = 1.25
     if isinstance(chunks, str):
         chunks = [(chunks, False)]
+    para = p2
     for chunk in chunks:
         text, bold = chunk[0], chunk[1]
         col = chunk[2] if len(chunk) > 2 else INK
-        style_run(p2.add_run(text), size=9.5, bold=bold, color=col)
+        if text.startswith("\n"):
+            para = cell.add_paragraph()
+            para.paragraph_format.space_before = Pt(6)
+            para.paragraph_format.space_after = Pt(0)
+            para.paragraph_format.line_spacing = 1.25
+            text = text.lstrip("\n")
+        style_run(para.add_run(text), size=9.5, bold=bold, color=col)
     doc.add_paragraph().paragraph_format.space_after = Pt(4)
 
 
@@ -750,6 +757,21 @@ callout(
          "trading. ", False),
         ("Ask whether the schedule on the table is the whole decision, or whether a separate resolution is "
          "needed to pursue bulk supply.", False),
+        ("\nAsk why the vendor alternatives are not part of the vote. ", True),
+        ("Two proposals in the meeting pack — RDT Plumbing and Drainage, and Decentral Energy — appear only "
+         "as attachments. Item 9.2 puts three sub-metering schedules to a vote and no bulk-supply option at "
+         "all, even though bulk supply is the one thing that changes the estate’s cost per kilolitre. Ask "
+         "whether Item 9.1 is discussion only, with no resolution and no vote. Ask for the date each proposal "
+         "was received and the date the pack was issued. If the alternatives will not be put to a vote, ask "
+         "that they at least be recorded in the minutes as tabled.", False),
+        ("\nAsk whether the decision should be split — and remember that it can always be moved. ", True),
+        ("A member may move to divide Item 9.2: decide the sub-metering schedule now, and send bulk supply to "
+         "a special general meeting on at least fourteen days’ written notice, once the terms have been "
+         "answered in writing and independently reviewed. If the meeting will not divide the item, a member "
+         "may move to defer Item 9.2 as a whole to a date certain. Moving the point is not refusing the water "
+         "fix. A grant of rights over the common property for ten years needs a 75% special resolution and "
+         "the City’s written consent in any event, and that cannot be done properly in one evening from a "
+         "one-page summary. Proxies stay valid for an adjournment under clause 14.3.", False),
     ],
 )
 
