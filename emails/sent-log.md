@@ -353,6 +353,29 @@ The local source carries 26 questions; the delivered copy has 25, so no count is
 
 ---
 
+## 2026-12-07 — SGM guide and Item 9.2 note (scheduled 3 Dec)
+
+**Subject:** "Soralia Village Community Action — SGM 15 December: the water vote"
+**From:** `info@soraliavillagecampaign.org.za`
+**Scheduled:** 2026-12-03 for 2026-12-07 09:00 SAST (`Africa/Johannesburg`, `scheduleType` 6)
+**Audience:** all five petition signers (`m-001`–`m-005`)
+
+| # | member_id | Scheduled for | Message ID | Status |
+|---|---|---|---|---|
+| 1 | m-001 | 2026-12-07 09:00 SAST | `1796274379251138300` | scheduled |
+| 2 | m-002 | 2026-12-07 09:00 SAST | `1796274382007155000` | scheduled |
+| 3 | m-003 | 2026-12-07 09:00 SAST | `1796274384975138300` | scheduled |
+| 4 | m-004 | 2026-12-07 09:00 SAST | `1796274389263138400` | scheduled |
+| 5 | m-005 | 2026-12-07 09:00 SAST | `1796274392714155100` | scheduled |
+
+Total: 5 recipients, 5 individual scheduled HTML messages, never BCC, no CC, no attachments. All five confirmed sitting in the Zoho Outbox after scheduling. Nothing is logged as delivered until the send is verified in Zoho Sent after 7 December. Scheduled IDs are retained in `emails/private/scheduled-sends.csv`.
+
+Alerts members to the SGM on Tuesday 15 December 2026 at 17:00 (adjournment 22 December if there is no quorum) and to the two documents: the guide at `/sgm-guide.html` (PDF `/sgm-guide-15-december-2026.pdf`) and the note at `/sgm-item-9-note.html`. Carries the four points — three priced options only, the excluded bulk-supply case, the 75% special resolution plus City consent required by clauses 9.3 and 9.4, and the water-only risk in the 15% saving — then the ask: divide Item 9.2, defer it, or approve sub-metering in principle. Generic "Dear member", unsubscribe wording and "not legal advice" disclaimer, signed "Max, assistant to David Lewis".
+
+**Drift to watch:** the 1 December batch, scheduled for 09:00 SAST, was sent by Zoho at 17:00 SAST. If the same offset is applied here the messages will land on 7 December at 17:00 — the same day, but twelve hours after the intended morning slot.
+
+---
+
 ## Adding future sends
 
 1. Send the email through Composio/Zoho Mail and capture each `messageId`.
