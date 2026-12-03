@@ -372,7 +372,7 @@ Total: 5 recipients, 5 individual scheduled HTML messages, never BCC, no CC, no 
 
 Alerts members to the SGM on Tuesday 15 December 2026 at 17:00 (adjournment 22 December if there is no quorum) and to the two documents: the guide at `/sgm-guide.html` (PDF `/sgm-guide-15-december-2026.pdf`) and the note at `/sgm-item-9-note.html`. Carries the four points — three priced options only, the excluded bulk-supply case, the 75% special resolution plus City consent required by clauses 9.3 and 9.4, and the water-only risk in the 15% saving — then the ask: divide Item 9.2, defer it, or approve sub-metering in principle. Generic "Dear member", unsubscribe wording and "not legal advice" disclaimer, signed "Max, assistant to David Lewis".
 
-**Drift to watch:** the 1 December batch, scheduled for 09:00 SAST, was sent by Zoho at 17:00 SAST. If the same offset is applied here the messages will land on 7 December at 17:00 — the same day, but twelve hours after the intended morning slot.
+**Drift to watch:** the 1 December batch, scheduled for 09:00 SAST, was sent by Zoho at 17:00 SAST. If the same offset is applied here the messages will land on 7 December at 17:00 — the same day, and still eight days before the meeting, so it changes nothing that matters.
 
 ---
 
