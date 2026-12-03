@@ -335,6 +335,24 @@ Sent as five individual HTML messages (never BCC), with unsubscribe wording and 
 
 ---
 
+## 2026-12-03 — Item 9.2 letter to the managing agent and compliance trustee (outreach)
+
+| # | Recipient | Sent | Message ID | Status |
+|---|---|---|---|---|
+| 1 | Managing agent (community scheme manager) | 2026-12-03 | `1796272880789144400` | sent, delivered |
+| 2 | Compliance portfolio (trustee) | 2026-12-03 | `1796272880789144400` | sent, delivered |
+
+Total: 1 message, 2 recipients in the To field, delivered. Cc to the campaign principal. Not a member send — logged here by role only, with the addresses and names in `emails/private/outreach-log.csv`.
+
+**Subject:** "SGM 15 December 2026 - Item 9.2: request for information and a procedural request".
+**Channel:** HTML message from `info@soraliavillagecampaign.org.za`, hosted dark logo, links to `/sgm-item-9-note.html` and `/sgm-guide.html`.
+
+Sent on the principal's instruction. As delivered it carries **25 numbered questions** in sections A–F: which options may be voted on, whether Item 9.1 is discussion only, how a motion to divide or defer will be put, what approving 9.2.1–9.2.3 actually approves, the Decentral terms (ownership, exclusivity, source mix, tested yield, treatment and testing, liability, exit and rehabilitation), and the procedural request. Section F asks that Item 9.2 be divided — which of the three tabled options, if any, is approved on 15 December, with bulk supply to a properly noticed special meeting — or, failing that, deferred as a whole to a date certain, or replaced by a resolution approving sub-metering in principle with a compliant comparison to follow.
+
+The local source carries 26 questions; the delivered copy has 25, so no count is quoted in member-facing copy. Note that the letter renders its questions as bulleted paragraphs, not numbers.
+
+---
+
 ## Adding future sends
 
 1. Send the email through Composio/Zoho Mail and capture each `messageId`.
