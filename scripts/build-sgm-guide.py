@@ -462,6 +462,13 @@ rich(doc, [("What a “schedule” is. ", True), (
     "and the term, and it gives the committee the mandate to place the order and impose the levy. The agenda "
     "offers no separate vote on the principle, and no option under which the vendor or the price stays open.",
     False)])
+rich(doc, [("The current system, and what the pack does not put to a vote. ", True), (
+    "Our current system uses City bulk water supply and manual sub-metering. The three schedules on the "
+    "agenda are digital sub-metering options. An alternative sub-metering vendor proposal and a bulk-water "
+    "proposal are in the information pack, but neither is on the agenda. Given the lack of time and the fact "
+    "that our questions have not been answered before the meeting, we recommend that the item be changed: "
+    "mandate the new committee to conduct due diligence on both water sub-metering and bulk supply, and to "
+    "report back within three months.", False)])
 
 h2(doc, "Option 1 — WaterWatch keypad / CIU purchase")
 rich(doc, [("Cost. ", True), (
@@ -759,7 +766,13 @@ callout(
     doc,
     "Before you vote",
     [
-        ("Ask what the total cost is over the contract term, not just this month. Option 3 rent-to-own is "
+        ("Our recommendation. ", True),
+        ("Because the current system is City bulk water supply and manual sub-metering, and the agenda puts "
+         "only digital sub-metering to a vote, we recommend that the item be changed: mandate the new committee "
+         "to conduct due diligence on both water sub-metering and bulk supply, and report back within three "
+         "months. The questions and motions below are the alternatives if the meeting will not change the "
+         "item.", False),
+        ("\nAsk what the total cost is over the contract term, not just this month. Option 3 rent-to-own is "
          "R69.00 a month for five years — about R4,140 per meter — against R4,634.50 up front. ", False),
         ("Ask who owns the hardware at the end, who maintains it, and what happens if the vendor stops "
          "trading. ", False),
