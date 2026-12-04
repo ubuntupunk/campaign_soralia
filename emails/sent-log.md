@@ -360,13 +360,13 @@ The local source carries 26 questions; the delivered copy has 25, so no count is
 **Originally scheduled:** 2026-12-03/04 for 2026-12-07 09:00 SAST (`Africa/Johannesburg`, `scheduleType` 6)
 **Cancelled:** 2026-12-04, before send, after Fred's input changed the recommendation
 **Re-scheduled:** 2026-12-04 for the same 2026-12-07 09:00 SAST slot
-**Audience:** all ten petition signers (`m-001`–`m-010`)
+**Audience:** all eleven petition signers (`m-001`–`m-011`)
 
 The first ten scheduled messages carried the earlier ask — divide Item 9.2, defer it, or approve sub-metering in principle. Once Fred's recommendation was added to the guide, that copy no longer matched the linked documents. All ten were deleted from the Zoho Outbox (folder `7009601000000008028`); the Outbox was verified empty. The message IDs below were cancelled:
 
 `1796274379251138300`, `1796274382007155000`, `1796274384975138300`, `1796274389263138400`, `1796274392714155100`, `1796386549845155100`, `1796386552769155100`, `1796393521258155300`, `1796393524838155300`, `1796393527913155300`.
 
-Ten corrected individual HTML messages are now scheduled (never BCC, no CC, no attachments):
+Eleven corrected individual HTML messages are now scheduled (never BCC, no CC, no attachments); m-011 was added on 4 December:
 
 | # | member_id | Scheduled for | Message ID | Status |
 |---|---|---|---|---|
@@ -380,6 +380,7 @@ Ten corrected individual HTML messages are now scheduled (never BCC, no CC, no a
 | 8 | m-008 | 2026-12-07 09:00 SAST | `1796396765306138300` | scheduled |
 | 9 | m-009 | 2026-12-07 09:00 SAST | `1796396769313155100` | scheduled |
 | 10 | m-010 | 2026-12-07 09:00 SAST | `1796396772992138400` | scheduled |
+| 11 | m-011 | 2026-12-07 09:00 SAST | `1796401772246155100` | scheduled |
 
 Nothing is logged as delivered until the send is verified in Zoho Sent after 7 December. Both the cancelled and replacement IDs are retained in `emails/private/scheduled-sends.csv`.
 
