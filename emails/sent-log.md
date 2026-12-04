@@ -358,7 +358,7 @@ The local source carries 26 questions; the delivered copy has 25, so no count is
 **Subject:** "Soralia Village Community Action — SGM 15 December: the water vote"
 **From:** `info@soraliavillagecampaign.org.za`
 **Scheduled:** 2026-12-03 for 2026-12-07 09:00 SAST (`Africa/Johannesburg`, `scheduleType` 6)
-**Audience:** all seven petition signers (`m-001`–`m-007`)
+**Audience:** all ten petition signers (`m-001`–`m-010`)
 
 | # | member_id | Scheduled for | Message ID | Status |
 |---|---|---|---|---|
@@ -369,8 +369,11 @@ The local source carries 26 questions; the delivered copy has 25, so no count is
 | 5 | m-005 | 2026-12-07 09:00 SAST | `1796274392714155100` | scheduled |
 | 6 | m-006 | 2026-12-07 09:00 SAST | `1796386549845155100` | scheduled |
 | 7 | m-007 | 2026-12-07 09:00 SAST | `1796386552769155100` | scheduled |
+| 8 | m-008 | 2026-12-07 09:00 SAST | `1796393521258155300` | scheduled |
+| 9 | m-009 | 2026-12-07 09:00 SAST | `1796393524838155300` | scheduled |
+| 10 | m-010 | 2026-12-07 09:00 SAST | `1796393527913155300` | scheduled |
 
-Total: 7 recipients, 7 individual scheduled HTML messages, never BCC, no CC, no attachments. The first five were scheduled on 3 December; `m-006` and `m-007` were added to the membership list and scheduled on 4 December with the same body and slot. All seven confirmed sitting in the Zoho Outbox after scheduling. Nothing is logged as delivered until the send is verified in Zoho Sent after 7 December. Scheduled IDs are retained in `emails/private/scheduled-sends.csv`.
+Total: 10 recipients, 10 individual scheduled HTML messages, never BCC, no CC, no attachments. The first five were scheduled on 3 December; `m-006` and `m-007` on 4 December; `m-008`–`m-010` on 4 December (same body and slot). All ten confirmed sitting in the Zoho Outbox after scheduling. Nothing is logged as delivered until the send is verified in Zoho Sent after 7 December. Scheduled IDs are retained in `emails/private/scheduled-sends.csv`.
 
 Alerts members to the SGM on Tuesday 15 December 2026 at 17:00 (adjournment 22 December if there is no quorum) and to the two documents: the guide at `/sgm-guide.html` (PDF `/sgm-guide-15-december-2026.pdf`) and the note at `/sgm-item-9-note.html`. Carries the four points — three priced options only, the excluded bulk-supply case, the 75% special resolution plus City consent required by clauses 9.3 and 9.4, and the water-only risk in the 15% saving — then the ask: divide Item 9.2, defer it, or approve sub-metering in principle. Generic "Dear member", unsubscribe wording and "not legal advice" disclaimer, signed "Max, assistant to David Lewis".
 
