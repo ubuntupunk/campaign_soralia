@@ -353,29 +353,37 @@ The local source carries 26 questions; the delivered copy has 25, so no count is
 
 ---
 
-## 2026-12-07 — SGM guide and Item 9.2 note (scheduled 3 Dec)
+## 2026-12-07 — SGM guide and Item 9.2 note (corrected mailout)
 
 **Subject:** "Soralia Village Community Action — SGM 15 December: the water vote"
 **From:** `info@soraliavillagecampaign.org.za`
-**Scheduled:** 2026-12-03 for 2026-12-07 09:00 SAST (`Africa/Johannesburg`, `scheduleType` 6)
+**Originally scheduled:** 2026-12-03/04 for 2026-12-07 09:00 SAST (`Africa/Johannesburg`, `scheduleType` 6)
+**Cancelled:** 2026-12-04, before send, after Fred's input changed the recommendation
+**Re-scheduled:** 2026-12-04 for the same 2026-12-07 09:00 SAST slot
 **Audience:** all ten petition signers (`m-001`–`m-010`)
+
+The first ten scheduled messages carried the earlier ask — divide Item 9.2, defer it, or approve sub-metering in principle. Once Fred's recommendation was added to the guide, that copy no longer matched the linked documents. All ten were deleted from the Zoho Outbox (folder `7009601000000008028`); the Outbox was verified empty. The message IDs below were cancelled:
+
+`1796274379251138300`, `1796274382007155000`, `1796274384975138300`, `1796274389263138400`, `1796274392714155100`, `1796386549845155100`, `1796386552769155100`, `1796393521258155300`, `1796393524838155300`, `1796393527913155300`.
+
+Ten corrected individual HTML messages are now scheduled (never BCC, no CC, no attachments):
 
 | # | member_id | Scheduled for | Message ID | Status |
 |---|---|---|---|---|
-| 1 | m-001 | 2026-12-07 09:00 SAST | `1796274379251138300` | scheduled |
-| 2 | m-002 | 2026-12-07 09:00 SAST | `1796274382007155000` | scheduled |
-| 3 | m-003 | 2026-12-07 09:00 SAST | `1796274384975138300` | scheduled |
-| 4 | m-004 | 2026-12-07 09:00 SAST | `1796274389263138400` | scheduled |
-| 5 | m-005 | 2026-12-07 09:00 SAST | `1796274392714155100` | scheduled |
-| 6 | m-006 | 2026-12-07 09:00 SAST | `1796386549845155100` | scheduled |
-| 7 | m-007 | 2026-12-07 09:00 SAST | `1796386552769155100` | scheduled |
-| 8 | m-008 | 2026-12-07 09:00 SAST | `1796393521258155300` | scheduled |
-| 9 | m-009 | 2026-12-07 09:00 SAST | `1796393524838155300` | scheduled |
-| 10 | m-010 | 2026-12-07 09:00 SAST | `1796393527913155300` | scheduled |
+| 1 | m-001 | 2026-12-07 09:00 SAST | `1796396731293155300` | scheduled |
+| 2 | m-002 | 2026-12-07 09:00 SAST | `1796396736370155300` | scheduled |
+| 3 | m-003 | 2026-12-07 09:00 SAST | `1796396740728138300` | scheduled |
+| 4 | m-004 | 2026-12-07 09:00 SAST | `1796396745172155100` | scheduled |
+| 5 | m-005 | 2026-12-07 09:00 SAST | `1796396751092155300` | scheduled |
+| 6 | m-006 | 2026-12-07 09:00 SAST | `1796396755913155000` | scheduled |
+| 7 | m-007 | 2026-12-07 09:00 SAST | `1796396761298155100` | scheduled |
+| 8 | m-008 | 2026-12-07 09:00 SAST | `1796396765306138300` | scheduled |
+| 9 | m-009 | 2026-12-07 09:00 SAST | `1796396769313155100` | scheduled |
+| 10 | m-010 | 2026-12-07 09:00 SAST | `1796396772992138400` | scheduled |
 
-Total: 10 recipients, 10 individual scheduled HTML messages, never BCC, no CC, no attachments. The first five were scheduled on 3 December; `m-006` and `m-007` on 4 December; `m-008`–`m-010` on 4 December (same body and slot). All ten confirmed sitting in the Zoho Outbox after scheduling. Nothing is logged as delivered until the send is verified in Zoho Sent after 7 December. Scheduled IDs are retained in `emails/private/scheduled-sends.csv`.
+Nothing is logged as delivered until the send is verified in Zoho Sent after 7 December. Both the cancelled and replacement IDs are retained in `emails/private/scheduled-sends.csv`.
 
-Alerts members to the SGM on Tuesday 15 December 2026 at 17:00 (adjournment 22 December if there is no quorum) and to the two documents: the guide at `/sgm-guide.html` (PDF `/sgm-guide-15-december-2026.pdf`) and the note at `/sgm-item-9-note.html`. Carries the four points — three priced options only, the excluded bulk-supply case, the 75% special resolution plus City consent required by clauses 9.3 and 9.4, and the water-only risk in the 15% saving — then the ask: divide Item 9.2, defer it, or approve sub-metering in principle. Generic "Dear member", unsubscribe wording and "not legal advice" disclaimer, signed "Max, assistant to David Lewis".
+Alerts members to the SGM on Tuesday 15 December 2026 at 17:00 (adjournment 22 December if there is no quorum) and to the two documents: the guide at `/sgm-guide.html` (PDF `/sgm-guide-15-december-2026.pdf`) and the note at `/sgm-item-9-note.html`. Carries the four points — three priced options only, the excluded bulk-supply case, the 75% special resolution plus City consent required by clauses 9.3 and 9.4, and the water-only risk in the 15% saving — then the corrected ask: mandate the new committee to conduct due diligence on both water sub-metering and bulk supply and report back within three months, with divide/defer as alternatives. Generic "Dear member", unsubscribe wording and "not legal advice" disclaimer, signed "Max, assistant to David Lewis".
 
 **Drift to watch:** the 1 December batch, scheduled for 09:00 SAST, was sent by Zoho at 17:00 SAST. If the same offset is applied here the messages will land on 7 December at 17:00 — the same day, and still eight days before the meeting, so it changes nothing that matters.
 
