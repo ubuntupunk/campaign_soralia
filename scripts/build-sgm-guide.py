@@ -405,6 +405,18 @@ for label, value in meeting:
 fixed_widths(t, [3.9, 12.7])
 
 body(doc, "", space_after=10)
+callout(
+    doc,
+    "Our recommendation",
+    [
+        ("Our current system uses City bulk water supply and manual sub-metering. The three schedules on the "
+         "agenda are digital sub-metering options; an alternative sub-metering vendor proposal and a bulk-water "
+         "proposal are in the information pack but not on the agenda. With no time left and no answers to our "
+         "questions before the meeting, we recommend that Item 9.2 be changed: mandate the new committee to "
+         "conduct due diligence on both water sub-metering and bulk supply, and to report back within three "
+         "months. Dividing or deferring the item are alternatives if the meeting will not change it.", False),
+    ],
+)
 body(
     doc,
     "Prepared by Soralia Village Community Action from the SGM notice of 1 December 2026, the vendor "
