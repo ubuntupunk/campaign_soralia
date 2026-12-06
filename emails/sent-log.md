@@ -67,12 +67,12 @@ Total: 3 recipients, 3 sent, 0 failed.
 These were sent manually. New signers receive the same email automatically via
 `netlify/functions/submission-created.js`.
 
-## 2026-11-02 — Personal reply to John Wilke
+## 2026-11-02 — Personal reply to m-001
 
 **Subject:** Re: Thank you for signing the Soralia Village petition
 **From:** `info@soraliavillagecampaign.org.za`
 **Sent via:** Composio → Zoho Mail (`accountId` 7009601000000008002)
-**Audience:** John Wilke (reply to his CSOS-related question)
+**Audience:** m-001 (reply to his CSOS-related question)
 
 | # | Recipient | Sent | Message ID | Status |
 |---|---|---|---|---|
@@ -82,13 +82,13 @@ Total: 1 recipient, 1 sent, 0 failed.
 
 This was a one-on-one reply, not a campaign blast. It asked about his garage situation and penalties.
 
-## 2026-11-03 — John Wilke: strategy reply and draft formal dispute
+## 2026-11-03 — m-001: strategy reply and draft formal dispute
 
 **Subject:** Re: Thank you for signing the Soralia Village petition — a stronger route than "reasonable accommodation"
 **From:** `info@soraliavillagecampaign.org.za`
 **Sent via:** Composio → Zoho Mail (`accountId` 7009601000000008002)
-**To:** John Wilke (cc: David)
-**Attachment:** `john-wilke-formal-dispute-DRAFT.docx` (draft letter for his attorney to review)
+**To:** m-001 (cc: David)
+**Attachment:** `member-formal-dispute-DRAFT.docx` (draft letter for his attorney to review)
 **Approval:** Tier 3, sent on the principal's explicit individual authorisation.
 **Review chain:** Legal Officer and Campaign Chief review **not obtained** — both roles unstaffed on the day. The charter's "a human sends" rule was overridden by the principal for this item. Recorded here so the audit trail is accurate.
 
@@ -104,7 +104,7 @@ One-on-one replies. The first advised a formal waiver application, disputed the 
 
 **Correction and attachments — message `1793715990844155100`.**
 **Subject:** Correction to the letter I sent you — read this before you give the letter to your attorney
-**Attachments:** `john-wilke-formal-dispute-v2-DRAFT.docx`, `john-wilke-clause-13-2-6-notice-DRAFT.docx`
+**Attachments:** `member-formal-dispute-v2-DRAFT.docx`, `member-clause-13-2-6-notice-DRAFT.docx`
 **Approval:** Tier 3, sent on the principal's explicit individual authorisation ("send to john").
 **Review chain:** Legal Officer and Campaign Chief review not obtained — both roles unstaffed. Principal override recorded, as above.
 
@@ -114,7 +114,7 @@ Withdrew three claims the evidence did not support (the R500 cap, "the constitut
 
 **Reply to his 4 November answer — message `1793778642921138300`.**
 **Subject:** You were right about the WhatsApp file — and your two answers close the weakest part of the letter
-**Attachment:** `john-wilke-formal-dispute-v2b-2026-11-04-DRAFT.docx`
+**Attachment:** `member-formal-dispute-v2b-2026-11-04-DRAFT.docx`
 **Approval:** Tier 3, sent on the principal's instruction ("let him know...").
 **Signature:** first message signed "Max, assistant to David Lewis".
 
