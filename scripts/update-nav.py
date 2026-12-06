@@ -23,7 +23,9 @@ GROUPS = [
     ]),
     ("documents", "Documents", [
         ("/sgm-guide.html", "SGM Guide", "sgm-guide.html"),
+        ("/green-forum.html", "Green Forum", "green-forum.html"),
         ("/charter.html", "Charter", "charter.html"),
+        ("/cbo-constitution.html", "CBO Constitution", "cbo-constitution.html"),
         ("/article.html", "Article", "article.html"),
         ("/communities-not-debts.html", "Communities, Not Debts", "communities-not-debts.html"),
         ("/governance-article.html", "Governance", "governance-article.html"),

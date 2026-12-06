@@ -1403,6 +1403,57 @@ footer a {
     }
 }
 
+/* Draft constitution */
+.constitution-clause {
+    padding-left: 3.4rem;
+    text-indent: -3.4rem;
+}
+
+.constitution-clause > strong {
+    color: var(--navy);
+    display: inline-block;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-indent: 0;
+    width: 3.4rem;
+}
+
+.constitution-subclause {
+    padding-left: 2.6rem;
+    text-indent: -2.6rem;
+}
+
+.constitution-subclause > strong {
+    color: var(--navy);
+    display: inline-block;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-indent: 0;
+    width: 2.6rem;
+}
+
+@media (max-width: 760px) {
+    .constitution-clause {
+        padding-left: 2.9rem;
+        text-indent: -2.9rem;
+    }
+
+    .constitution-clause > strong {
+        width: 2.9rem;
+    }
+
+    .constitution-subclause {
+        padding-left: 2.2rem;
+        text-indent: -2.2rem;
+    }
+
+    .constitution-subclause > strong {
+        width: 2.2rem;
+    }
+}
+
 /* Item 9.2 member note */
 .note-points {
     counter-reset: note;
