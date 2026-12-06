@@ -353,6 +353,22 @@ The local source carries 26 questions; the delivered copy has 25, so no count is
 
 ---
 
+## 2026-12-06 — Green Forum proposal to Grofree (outreach)
+
+| # | Recipient | Sent | Message ID | Status |
+|---|---|---|---|---|
+| 1 | Grofree (community greening initiative, Vrygrond) | 2026-12-06 | `1796540314034155300` | sent, delivered |
+
+Total: 1 message, 1 recipient in the To field, delivered. Not a member send — logged here by role only, with the address and named contact in `emails/private/outreach-log.csv`.
+
+**Subject:** "The Capricorn Greening & Public Art Challenge — a proposal for the precinct".
+**Channel:** HTML message from `info@soraliavillagecampaign.org.za`, hosted dark logo, no CC, no BCC.
+**Attachments:** `capricorn-greening-public-art-challenge.pdf` (94,287 bytes) and `cbo-constitution.pdf` (122,677 bytes), both verified in Zoho Sent.
+
+Introduces Soralia Village Community Action as a residents' organisation, states what we understand Grofree to do — community-focused composting and greening, with Vrygrond as its primary focus area and work with local activists on community aid, home gardening and composting — summarises the Capricorn Greening & Public Art Challenge (Sites A, B and C, and the Capricorn Square murals), explains why the corridor is one piece (including the October robbery of the EPWP Green Jobs team near iThemba Primary), links `/green-forum.html` and the proposal PDF, notes the proposed Community Charter and the draft CBO constitution as context, asks for nothing financial, and carries an opt-out line. Signed "David Robert Lewis, Organiser", with the standing "not legal advice" footer.
+
+---
+
 ## 2026-12-07 — SGM guide and Item 9.2 note (corrected mailout)
 
 **Subject:** "Soralia Village Community Action — SGM 15 December: the water vote"
