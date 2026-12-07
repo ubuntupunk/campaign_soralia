@@ -430,7 +430,29 @@ Total: 4 recipients, 4 sent, 0 failed.
 Sent individually to petition signers as internal mailing list members. No BCC, no CC, no attachments; generic "Dear member"; unsubscribe wording and "not legal advice" disclaimer; signed "Max, assistant to David Lewis". Added to internal SORALIA mailing list (ListMembership) with `m-012` through `m-015` references.
 
 ---
- 
+
+## 2026-12-07 — SGM guide email to further new members
+
+**Subject:** "Soralia Village Community Action — SGM 15 December: the water vote"
+**From:** `info@soraliavillagecampaign.org.za`
+**Sent:** 2026-12-07
+**Audience:** Four addresses across three new list entries (`m-016`–`m-018`); `m-016` is a household with two addresses, so it was sent to each separately.
+
+| # | Recipient | Sent | Message ID | Status |
+|---|---|---|---|---|
+| 1 | `m-016` (address 1 of 2) | 2026-12-07 | `1796664090435138300` | sent |
+| 2 | `m-016` (address 2 of 2) | 2026-12-07 | `1796664098710138300` | sent |
+| 3 | `m-017` | 2026-12-07 | `1796664103061155000` | sent |
+| 4 | `m-018` | 2026-12-07 | `1796664106022155000` | **bounced** |
+
+Total: 4 sends, 3 delivered, 1 bounced.
+
+**Bounce:** `m-018` hard-bounced — remote server returned `550 5.1.1 The email account that you tried to reach does not exist`. Bounce notification message ID `1796664111483162300`. The address is now suppressed for all future sends and the list membership is marked `BOUNCED`; a corrected address is awaited from the member. **Do not retry the failed address.**
+
+**Content:** same body as the earlier 7 December batch — the SGM guide explaining why the meeting is needed, both document links, and the due-diligence recommendation. Sent individually. No BCC, no CC, no attachments; generic "Dear member"; unsubscribe wording and "not legal advice" disclaimer; signed "Max, assistant to David Lewis".
+
+---
+
 ## Adding future sends
 
 1. Send the email through Composio/Zoho Mail and capture each `messageId`.
