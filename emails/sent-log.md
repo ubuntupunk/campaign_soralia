@@ -405,7 +405,32 @@ Alerts members to the SGM on Tuesday 15 December 2026 at 17:00 (adjournment 22 D
 **Drift to watch:** the 1 December batch, scheduled for 09:00 SAST, was sent by Zoho at 17:00 SAST. If the same offset is applied here the messages will land on 7 December at 17:00 — the same day, and still eight days before the meeting, so it changes nothing that matters.
 
 ---
+ 
+## 2026-12-07 — SGM guide email to new members
 
+**Subject:** "Soralia Village Community Action — SGM 15 December: the water vote"
+**From:** `info@soraliavillagecampaign.org.za`
+**Sent:** 2026-12-07
+**Audience:** Four new recipients (m-012 through m-015)
+
+| # | Recipient | Sent | Message ID | Status |
+|---|---|---|---|---|
+| 1 | `m-012` (Carolanne Beales) | 2026-12-07 | `1796651798391138300` | sent |
+| 2 | `m-013` (Lana Brink) | 2026-12-07 | `1796655221522138300` | sent |
+| 3 | `m-014` (Lee-Anne Brahams) | 2026-12-07 | `1796655283939155000` | sent |
+| 4 | `m-015` (Julie Sisabel) | 2026-12-07 | `1796655409588155100` | sent |
+
+Total: 4 recipients, 4 sent, 0 failed.
+
+**Content:** Updated SGM guide email explaining why the meeting is needed (CSOS Case 518015 adjudication highlighted that water system decisions need proper member oversight). Points include:
+- The meeting is Tuesday 15 December 2026 at 17:00
+- Guide links: https://soraliavillagecampaign.org.za/sgm-guide.html and https://soraliavillagecampaign.org.za/sgm-item-9-note.html
+- Recommendation: due diligence mandate or divide Item 9.2
+
+Sent individually to petition signers as internal mailing list members. No BCC, no CC, no attachments; generic "Dear member"; unsubscribe wording and "not legal advice" disclaimer; signed "Max, assistant to David Lewis". Added to internal SORALIA mailing list (ListMembership) with `m-012` through `m-015` references.
+
+---
+ 
 ## Adding future sends
 
 1. Send the email through Composio/Zoho Mail and capture each `messageId`.
