@@ -428,6 +428,21 @@ h1 {
     color: var(--orange);
 }
 
+/* A notice that carries no link — no hover lift, no pointer */
+.notice-static {
+    cursor: default;
+}
+
+.notice-static:hover {
+    transform: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.notice a {
+    color: var(--orange);
+    font-weight: 700;
+}
+
 .position-line {
     color: var(--navy);
     font-size: 1.1rem;
