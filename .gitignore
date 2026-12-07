@@ -4,10 +4,10 @@ emails/private/
 *.local.json
 
 # Root-level documents with PII (signed scans, member data, internal docs)
-"Resolution - Restablishment of Democratic Chair.pdf"
-"Soralia Village SGM (15 December 2026) — Special Business Water Metering Options & Member Voting Guide(1).docx"
-"Side_by_Side_Comparison_Matrix.docx"
-"Soralia Village HOA - AGM Notice and Agenda - 13 July 2026.pdf"
+Resolution - Restablishment of Democratic Chair.pdf
+Soralia Village SGM (15 December 2026) — Special Business Water Metering Options & Member Voting Guide(1).docx
+Side_by_Side_Comparison_Matrix.docx
+Soralia Village HOA - AGM Notice and Agenda - 13 July 2026.pdf
 agent_backup_refactor_instructions.md
 statement-by-trustees.md
 Article.docx

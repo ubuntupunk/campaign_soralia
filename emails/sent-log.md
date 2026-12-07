@@ -415,10 +415,10 @@ Alerts members to the SGM on Tuesday 15 December 2026 at 17:00 (adjournment 22 D
 
 | # | Recipient | Sent | Message ID | Status |
 |---|---|---|---|---|
-| 1 | `m-012` (Carolanne Beales) | 2026-12-07 | `1796651798391138300` | sent |
-| 2 | `m-013` (Lana Brink) | 2026-12-07 | `1796655221522138300` | sent |
-| 3 | `m-014` (Lee-Anne Brahams) | 2026-12-07 | `1796655283939155000` | sent |
-| 4 | `m-015` (Julie Sisabel) | 2026-12-07 | `1796655409588155100` | sent |
+| 1 | `m-012` | 2026-12-07 | `1796651798391138300` | sent |
+| 2 | `m-013` | 2026-12-07 | `1796655221522138300` | sent |
+| 3 | `m-014` | 2026-12-07 | `1796655283939155000` | sent |
+| 4 | `m-015` | 2026-12-07 | `1796655409588155100` | sent |
 
 Total: 4 recipients, 4 sent, 0 failed.
 
