@@ -371,6 +371,32 @@ Introduces Soralia Village Community Action as a residents' organisation, states
 
 ---
 
+## 2026-12-06 — Green Forum outreach to two further Vrygrond organisations
+
+Two further letters in the same Green Forum round, each sent individually from `info@soraliavillagecampaign.org.za`, HTML, no CC, no BCC.
+
+| # | Recipient | Sent | Message ID | Status |
+|---|---|---|---|---|
+| 1 | Vrygrond Peace Garden (community garden) | 2026-12-06 | `1796574686843155100` | sent, delivered |
+| 2 | Where Rainbows Meet (community centre, Vrygrond) | 2026-12-06 | `1796574991810155100` | sent, delivered |
+
+**Subjects:** "Green Forum initiative - a natural fit for Vrygrond Peace Garden" and "Green Forum collaboration - connecting wetland stewardship across Vrygrond".
+Sources: `/home/ubuntupunk/campaign-cases/outreach/2026-12-06-vrygrond-peace-garden-letter.txt` and `...-where-rainbows-meet-letter.txt` (local, outside the repo). Addresses and contacts in `emails/private/outreach-log.csv`.
+
+---
+
+## 2026-12-06 — Wetland letter sent to the wrong Nature Connect (correction noted 2026-12-10)
+
+A wetland-stewardship letter went to `info@natureconnect.org.za` on 2026-12-06 (message `1796574462519155000`), addressed to "Nature Connect". That address belongs to **People Nature Connect**, an environmental-education NPO based in northern KwaZulu-Natal — not the Cape Town body.
+
+**Reply (2026-12-07, message `1796631106509162300`):** a staff member replied to say we most likely meant "the Nature Connect team based in Cape Town" and that People Nature Connect is based in northern KwaZulu-Natal. No further correspondence sent; the reply was noted for the record only.
+
+**Correct Cape Town contact (identified, not yet used):** Nature Connect, `natureconnect.earth`, `admin@natureconnect.earth`, Unit 3B Tokai on Main Business Park, 2 Burchell Street, Tokai 7945 (head office 021 100 5613; education programme 021 706 8523). The letter was **not** re-issued — awaiting the principal's word. Do not reuse `natureconnect.org.za`.
+
+Letter source: `/home/ubuntupunk/campaign-cases/outreach/2026-12-06-nature-connect-wetland-letter.txt` (local). Entries in `emails/private/outreach-log.csv` (private).
+
+---
+
 ## 2026-12-07 — SGM guide and Item 9.2 note (corrected mailout)
 
 **Subject:** "Soralia Village Community Action — SGM 15 December: the water vote"
@@ -386,25 +412,25 @@ The first ten scheduled messages carried the earlier ask — divide Item 9.2, de
 
 Eleven corrected individual HTML messages are now scheduled (never BCC, no CC, no attachments); m-011 was added on 4 December:
 
-| # | member_id | Scheduled for | Message ID | Status |
-|---|---|---|---|---|
-| 1 | m-001 | 2026-12-07 09:00 SAST | `1796396731293155300` | scheduled |
-| 2 | m-002 | 2026-12-07 09:00 SAST | `1796396736370155300` | scheduled |
-| 3 | m-003 | 2026-12-07 09:00 SAST | `1796396740728138300` | scheduled |
-| 4 | m-004 | 2026-12-07 09:00 SAST | `1796396745172155100` | scheduled |
-| 5 | m-005 | 2026-12-07 09:00 SAST | `1796396751092155300` | scheduled |
-| 6 | m-006 | 2026-12-07 09:00 SAST | `1796396755913155000` | scheduled |
-| 7 | m-007 | 2026-12-07 09:00 SAST | `1796396761298155100` | scheduled |
-| 8 | m-008 | 2026-12-07 09:00 SAST | `1796396765306138300` | scheduled |
-| 9 | m-009 | 2026-12-07 09:00 SAST | `1796396769313155100` | scheduled |
-| 10 | m-010 | 2026-12-07 09:00 SAST | `1796396772992138400` | scheduled |
-| 11 | m-011 | 2026-12-07 09:00 SAST | `1796401772246155100` | scheduled |
+| # | member_id | Scheduled for | Scheduled ID | Delivered ID | Status |
+|---|---|---|---|---|---|
+| 1 | m-001 | 2026-12-07 09:00 SAST | `1796396731293155300` | `1796626802066166100` | sent, delivered (09:00 SAST) |
+| 2 | m-002 | 2026-12-07 09:00 SAST | `1796396736370155300` | `1796626801145166000` | sent, delivered (09:00 SAST) |
+| 3 | m-003 | 2026-12-07 09:00 SAST | `1796396740728138300` | `1796626801155166000` | sent, delivered (09:00 SAST) |
+| 4 | m-004 | 2026-12-07 09:00 SAST | `1796396745172155100` | `1796626800459149400` | sent, delivered (09:00 SAST) |
+| 5 | m-005 | 2026-12-07 09:00 SAST | `1796396751092155300` | `1796626802015149701` | sent, delivered (09:00 SAST) |
+| 6 | m-006 | 2026-12-07 09:00 SAST | `1796396755913155000` | `1796626801812149500` | sent, delivered (09:00 SAST) |
+| 7 | m-007 | 2026-12-07 09:00 SAST | `1796396761298155100` | `1796626800495150100` | sent, delivered (09:00 SAST) |
+| 8 | m-008 | 2026-12-07 09:00 SAST | `1796396765306138300` | `1796626802015149700` | sent, delivered (09:00 SAST) |
+| 9 | m-009 | 2026-12-07 09:00 SAST | `1796396769313155100` | `1796626801123166000` | sent, delivered (09:00 SAST) |
+| 10 | m-010 | 2026-12-07 09:00 SAST | `1796396772992138400` | `1796626801159166000` | sent, delivered (09:00 SAST) |
+| 11 | m-011 | 2026-12-07 09:00 SAST | `1796401772246155100` | `1796626800549152000` | sent, delivered (09:00 SAST) |
 
-Nothing is logged as delivered until the send is verified in Zoho Sent after 7 December. Both the cancelled and replacement IDs are retained in `emails/private/scheduled-sends.csv`.
+**Verified 2026-12-10:** all eleven delivered, `mailDeliveryStatus: success`, at 09:00 SAST on 7 December — no drift on this batch (unlike the 1 December send, which landed at 17:00). Delivered IDs backfilled in `emails/private/scheduled-sends.csv`; both the cancelled and replacement IDs are retained there.
 
 Alerts members to the SGM on Tuesday 15 December 2026 at 17:00 (adjournment 22 December if there is no quorum) and to the two documents: the guide at `/sgm-guide.html` (PDF `/sgm-guide-15-december-2026.pdf`) and the note at `/sgm-item-9-note.html`. Carries the four points — three priced options only, the excluded bulk-supply case, the 75% special resolution plus City consent required by clauses 9.3 and 9.4, and the water-only risk in the 15% saving — then the corrected ask: mandate the new committee to conduct due diligence on both water sub-metering and bulk supply and report back within three months, with divide/defer as alternatives. Generic "Dear member", unsubscribe wording and "not legal advice" disclaimer, signed "Max, assistant to David Lewis".
 
-**Drift to watch:** the 1 December batch, scheduled for 09:00 SAST, was sent by Zoho at 17:00 SAST. If the same offset is applied here the messages will land on 7 December at 17:00 — the same day, and still eight days before the meeting, so it changes nothing that matters.
+**Drift:** the 1 December batch, scheduled for 09:00 SAST, was sent by Zoho at 17:00 SAST. This batch did not drift: all eleven were delivered at 09:00 SAST on 7 December.
 
 ---
  
@@ -423,6 +449,8 @@ Alerts members to the SGM on Tuesday 15 December 2026 at 17:00 (adjournment 22 D
 | 4 | `m-015` | 2026-12-07 | `1796655409588155100` | sent |
 
 Total: 4 recipients, 4 sent, 0 failed.
+
+**Duplicate found (2026-12-10 verification):** this batch was sent manually at 23:54–23:56 SAST on 7 December, and Zoho Sent shows **two** messages to `m-012` — `1796651665811138300` (23:54:25) and `1796651798391138300` (23:56:38), both `success`, both with the bare subject "SGM 15 December: the water vote". One member therefore received the email twice, two minutes apart. Nothing sent in error; recorded here so the count is accurate. All four addresses verified `success`.
 
 **Content:** Updated SGM guide email explaining why the meeting is needed (CSOS Case 518015 adjudication highlighted that water system decisions need proper member oversight). Points include:
 - The meeting is Tuesday 15 December 2026 at 17:00
