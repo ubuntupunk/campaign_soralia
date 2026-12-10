@@ -367,6 +367,8 @@ Total: 1 message, 1 recipient in the To field, delivered. Not a member send — 
 
 Introduces Soralia Village Community Action as a residents' organisation, states what we understand Grofree to do — community-focused composting and greening, with Vrygrond as its primary focus area and work with local activists on community aid, home gardening and composting — summarises the Capricorn Greening & Public Art Challenge (Sites A, B and C, and the Capricorn Square murals), explains why the corridor is one piece (including the October robbery of the EPWP Green Jobs team near iThemba Primary), links `/green-forum.html` and the proposal PDF, notes the proposed Community Charter and the draft CBO constitution as context, asks for nothing financial, and carries an opt-out line. Signed "David Robert Lewis, Organiser", with the standing "not legal advice" footer.
 
+**Follow-up (2026-12-10):** Grofree responded to this email; the principal replied the same day. Details in `emails/private/outreach-log.csv` (private).
+
 ---
 
 ## 2026-12-07 — SGM guide and Item 9.2 note (corrected mailout)
