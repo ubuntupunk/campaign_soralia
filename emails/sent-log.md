@@ -504,7 +504,7 @@ Total: 4 sends, 3 delivered, 1 bounced.
 **Subject:** "Soralia Village Community Action — Pre-SGM newsletter: water, handovers, and accountability"
 **From:** `info@soraliavillagecampaign.org.za`
 **Scheduled:** 2026-12-11 09:00:00 Africa/Johannesburg (Zoho schedule type 6). **Known drift:** the 1 Dec and 7 Dec batches scheduled for 09:00 SAST were delivered at 17:00 SAST; this batch may land at 17:00 SAST on 11 Dec rather than 09:00. Verify actual delivery after 11 Dec.
-**Audience:** 17 active list members (`m-001`–`m-017`), 18 addresses total (`m-016` is a household with two addresses, each scheduled separately). `m-018` excluded (bounced/suppressed).
+**Audience:** 21 active list members (`m-001`–`m-017`, plus `m-019`–`m-022` added on 10 December), 22 addresses total (`m-016` is a household with two addresses, each scheduled separately). `m-018` excluded (bounced/suppressed).
 
 | # | Recipient | Scheduled for | Message ID | Status |
 |---|---|---|---|---|
@@ -526,7 +526,13 @@ Total: 4 sends, 3 delivered, 1 bounced.
 | 16 | `m-016` (address 1 of 2) | 2026-12-11 09:00:00 SAST | `1796887791122138300` | scheduled |
 | 17 | `m-016` (address 2 of 2) | 2026-12-11 09:00:00 SAST | `1796887794819155100` | scheduled |
 | 18 | `m-017` | 2026-12-11 09:00:00 SAST | `1796887799144155300` | scheduled |
+| 19 | `m-019` | 2026-12-11 09:00:00 SAST | `1796914650815155300` | scheduled |
+| 20 | `m-020` | 2026-12-11 09:00:00 SAST | `1796914654520155100` | scheduled |
+| 21 | `m-021` | 2026-12-11 09:00:00 SAST | `1796914657814138300` | scheduled |
+| 22 | `m-022` | 2026-12-11 09:00:00 SAST | `1796914660869138400` | scheduled |
 
-Total: 18 scheduled, 0 sent, 0 failed. **Do not log as delivered until verified after 2026-12-11.**
+Total: 22 scheduled, 0 sent, 0 failed. **Do not log as delivered until verified after 2026-12-11.**
+
+`m-019`–`m-022` were added to the mailing list on 10 December and scheduled the same day to the same slot, so all 22 addresses receive the newsletter together. Zoho's `sentDateInGMT` for queued messages runs about 8 hours ahead of the real clock on this account, so the stored time cannot be used to confirm the delivery slot; check `mailDeliveryStatus` and the delivered `Date` header instead.
 
 **Content:** Pre-SGM newsletter covering (1) water-metering vote / request to postpone Item 9.2 pending Trafalgar answers and vendor comparisons, (2) unlawful automatic handovers not tabled (ultra vires clauses 7.6.8 and 8.6; July resolution extending handover period to three months does not fix aged-debt problem; opposition to receipting fees), (3) interim mandate and unilateral waste-management changes after CSOS 518015, (4) PAIA application on municipal water bill/sub-metering after Water Brigade dissolution, (5) SAPS Muizenberg docket/request for investigation (allegations, no names), (6) Capricorn Green Forum / greening-public-art letter. Includes standing position on legitimate debt collection and timely levy payment. No attachments. Sent individually, no BCC/CC. Signed "Max, assistant to David Lewis". Unsubscribe wording and "not legal advice" disclaimer included.
