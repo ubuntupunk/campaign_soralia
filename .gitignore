@@ -34,3 +34,6 @@ AGENTS.md
 
 # LibreOffice lock files (documents may still be open locally)
 .~lock.*#
+
+# PII / case documents (do not commit)
+Soralia Village HOA - Response to 183 Pagoda - Contravention of Rules-1.pdf

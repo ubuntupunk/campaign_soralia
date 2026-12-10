@@ -464,3 +464,37 @@ Total: 4 sends, 3 delivered, 1 bounced.
 4. Add a row to this file using the `member_id`. Never add an address, a name,
    or a hash of an address.
 5. Commit only this file, never `emails/private/`.
+
+---
+
+## 2026-12-10 — Pre-SGM newsletter (scheduled for 2026-12-11 09:00 SAST)
+
+**Subject:** "Soralia Village Community Action — Pre-SGM newsletter: water, handovers, and accountability"
+**From:** `info@soraliavillagecampaign.org.za`
+**Scheduled:** 2026-12-11 09:00:00 Africa/Johannesburg (Zoho schedule type 6). **Known drift:** the 1 Dec and 7 Dec batches scheduled for 09:00 SAST were delivered at 17:00 SAST; this batch may land at 17:00 SAST on 11 Dec rather than 09:00. Verify actual delivery after 11 Dec.
+**Audience:** 17 active list members (`m-001`–`m-017`), 18 addresses total (`m-016` is a household with two addresses, each scheduled separately). `m-018` excluded (bounced/suppressed).
+
+| # | Recipient | Scheduled for | Message ID | Status |
+|---|---|---|---|---|
+| 1 | `m-001` | 2026-12-11 09:00:00 SAST | `1796887737494155100` | scheduled |
+| 2 | `m-002` | 2026-12-11 09:00:00 SAST | `1796887740971155100` | scheduled |
+| 3 | `m-003` | 2026-12-11 09:00:00 SAST | `1796887745795155100` | scheduled |
+| 4 | `m-004` | 2026-12-11 09:00:00 SAST | `1796887749176155300` | scheduled |
+| 5 | `m-005` | 2026-12-11 09:00:00 SAST | `1796887752410155100` | scheduled |
+| 6 | `m-006` | 2026-12-11 09:00:00 SAST | `1796887755566138400` | scheduled |
+| 7 | `m-007` | 2026-12-11 09:00:00 SAST | `1796887758651138300` | scheduled |
+| 8 | `m-008` | 2026-12-11 09:00:00 SAST | `1796887762363155100` | scheduled |
+| 9 | `m-009` | 2026-12-11 09:00:00 SAST | `1796887765494155000` | scheduled |
+| 10 | `m-010` | 2026-12-11 09:00:00 SAST | `1796887768869155100` | scheduled |
+| 11 | `m-011` | 2026-12-11 09:00:00 SAST | `1796887772360155300` | scheduled |
+| 12 | `m-012` | 2026-12-11 09:00:00 SAST | `1796887775722155300` | scheduled |
+| 13 | `m-013` | 2026-12-11 09:00:00 SAST | `1796887779743155100` | scheduled |
+| 14 | `m-014` | 2026-12-11 09:00:00 SAST | `1796887784227138400` | scheduled |
+| 15 | `m-015` | 2026-12-11 09:00:00 SAST | `1796887787249155300` | scheduled |
+| 16 | `m-016` (address 1 of 2) | 2026-12-11 09:00:00 SAST | `1796887791122138300` | scheduled |
+| 17 | `m-016` (address 2 of 2) | 2026-12-11 09:00:00 SAST | `1796887794819155100` | scheduled |
+| 18 | `m-017` | 2026-12-11 09:00:00 SAST | `1796887799144155300` | scheduled |
+
+Total: 18 scheduled, 0 sent, 0 failed. **Do not log as delivered until verified after 2026-12-11.**
+
+**Content:** Pre-SGM newsletter covering (1) water-metering vote / request to postpone Item 9.2 pending Trafalgar answers and vendor comparisons, (2) unlawful automatic handovers not tabled (ultra vires clauses 7.6.8 and 8.6; July resolution extending handover period to three months does not fix aged-debt problem; opposition to receipting fees), (3) interim mandate and unilateral waste-management changes after CSOS 518015, (4) PAIA application on municipal water bill/sub-metering after Water Brigade dissolution, (5) SAPS Muizenberg docket/request for investigation (allegations, no names), (6) Capricorn Green Forum / greening-public-art letter. Includes standing position on legitimate debt collection and timely levy payment. No attachments. Sent individually, no BCC/CC. Signed "Max, assistant to David Lewis". Unsubscribe wording and "not legal advice" disclaimer included.
