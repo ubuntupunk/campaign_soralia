@@ -391,7 +391,9 @@ A wetland-stewardship letter went to `info@natureconnect.org.za` on 2026-12-06 (
 
 **Reply (2026-12-07, message `1796631106509162300`):** a staff member replied to say we most likely meant "the Nature Connect team based in Cape Town" and that People Nature Connect is based in northern KwaZulu-Natal. No further correspondence sent; the reply was noted for the record only.
 
-**Correct Cape Town contact (identified, not yet used):** Nature Connect, `natureconnect.earth`, `admin@natureconnect.earth`, Unit 3B Tokai on Main Business Park, 2 Burchell Street, Tokai 7945 (head office 021 100 5613; education programme 021 706 8523). The letter was **not** re-issued — awaiting the principal's word. Do not reuse `natureconnect.org.za`.
+**Correct Cape Town contact:** Nature Connect, `natureconnect.earth`, `admin@natureconnect.earth`, Unit 3B Tokai on Main Business Park, 2 Burchell Street, Tokai 7945 (head office 021 100 5613; education programme 021 706 8523). Do not reuse `natureconnect.org.za`.
+
+**Re-issued 2026-12-10 to the Cape Town address:** message `1796900428500138300` to `admin@natureconnect.earth`, same subject and letter, HTML from `info@soraliavillagecampaign.org.za`, no CC, no BCC, no attachments. Verified `mailDeliveryStatus: success` in Zoho Sent. The earlier KZN letter is not retracted or followed up; only the Cape Town body now holds the proposal.
 
 Letter source: `/home/ubuntupunk/campaign-cases/outreach/2026-12-06-nature-connect-wetland-letter.txt` (local). Entries in `emails/private/outreach-log.csv` (private).
 
