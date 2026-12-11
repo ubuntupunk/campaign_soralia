@@ -529,13 +529,15 @@ Total: 4 sends, 3 delivered, 1 bounced.
 | 19 | `m-019` | 2026-12-11 09:00:00 SAST | `1796914650815155300` | scheduled |
 | 20 | `m-020` | 2026-12-11 09:00:00 SAST | `1796914654520155100` | scheduled |
 | 21 | `m-021` | 2026-12-11 09:00:00 SAST | `1796914657814138300` | scheduled |
-| 22 | `m-022` | 2026-12-11 09:00:00 SAST | `1796914660869138400` | scheduled |
+| 22 | `m-022` | 2026-12-11 09:00:00 SAST | `1796914660869138400` | superseded (wrong address) |
 | 23 | `m-018` | 2026-12-11 09:00:00 SAST | `1796915950684155100` | scheduled |
 
-Total: 23 scheduled, 0 sent, 0 failed. **Do not log as delivered until verified after 2026-12-11.**
+Total: 23 scheduled (1 superseded, 1 resent to corrected address), 0 confirmed delivered, 0 failed. **Do not log the rest as delivered until verified after 2026-12-11.**
 
 `m-019`–`m-022` were added to the mailing list on 10 December and scheduled the same day to the same slot, so all 22 addresses receive the newsletter together. Zoho's `sentDateInGMT` for queued messages runs about 8 hours ahead of the real clock on this account, so the stored time cannot be used to confirm the delivery slot; check `mailDeliveryStatus` and the delivered `Date` header instead.
 
 `m-018` was re-added on 10 December after the 7 December hard bounce. The bounce was our own transcription error, not a dead mailbox: the recorded local part was `nwabisthandwamnyanda`, which lost the closing `a` of "Nwabisa" (one inserted character at position 6 — no `n` was ever missing). The address was corrected, the old global suppression released, the `SORALIA` membership restored to `ACTIVE`, and a `RECTIFICATION` consent event recorded. Only `m-018`'s new address is used from here; the bounced address is never retried.
+
+`m-022`'s scheduled send (`1796914660869138400`, 2026-12-11 09:00 SAST slot) was addressed to the wrong mailbox (principal corrected the address on 2026-12-11; the original scheduled ID was not found in Outbox or Sent by metadata lookup, so its delivery outcome is unknown). The mailout was resent to the corrected address on 2026-12-11, message `1796978097921138400`, status `success` (Zoho send response). Logged in `emails/private/sent-log.csv` and `emails/private/scheduled-sends.csv`.
 
 **Content:** Pre-SGM newsletter covering (1) water-metering vote / request to postpone Item 9.2 pending Trafalgar answers and vendor comparisons, (2) unlawful automatic handovers not tabled (ultra vires clauses 7.6.8 and 8.6; July resolution extending handover period to three months does not fix aged-debt problem; opposition to receipting fees), (3) interim mandate and unilateral waste-management changes after CSOS 518015, (4) PAIA application on municipal water bill/sub-metering after Water Brigade dissolution, (5) SAPS Muizenberg docket/request for investigation (allegations, no names), (6) Capricorn Green Forum / greening-public-art letter. Includes standing position on legitimate debt collection and timely levy payment. No attachments. Sent individually, no BCC/CC. Signed "Max, assistant to David Lewis". Unsubscribe wording and "not legal advice" disclaimer included.
