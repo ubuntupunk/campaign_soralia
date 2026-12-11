@@ -565,3 +565,24 @@ Total: 7 sent, 0 failed. All `200 success` at the Zoho send API. Same body as th
 **Tenant welcome:** `t-001`, subject "Soralia Village Community Action — welcome to the tenants list", message `1796990887763155300`, status `success`. Templates: `emails/tenant-welcome.txt` / `.html`. Explains that the tenants list is separate from the members' (owners') list, invites participation in the Capricorn Greening & Public Art Forum and other community activities, and states that members' governance correspondence (SGM, CSOS, levy/debt-collection) is not sent to tenants.
 
 **List structure:** a `TENANTS` list was added to the `MailingList` enum in the private ops repo (`campaign/db`), migration `20261211120350_add_tenants_list`. `t-001` holds a `TENANT` relationship scoped to Soralia Village. Seven new members (`m-023`–`m-029`) are on `SORALIA`/`ACTIVE` with `consentBasis: LEGITIMATE_INTEREST` and source `request-2026-12-11`, matching the 10 Dec additions.
+
+---
+
+## 2026-12-11 — Pre-SGM newsletter to four more members, and a second tenant welcome
+
+**Subject (members):** "Soralia Village Community Action — Pre-SGM newsletter: water, handovers, and accountability"
+**Subject (tenant):** "Soralia Village Community Action — welcome to the tenants list"
+**From:** `info@soraliavillagecampaign.org.za`
+**Sent:** 2026-12-11, immediately, individually, no BCC/CC, no attachments.
+
+| # | Recipient | Message ID | Status |
+|---|---|---|---|
+| 1 | `m-031` | `1796997052152138400` | **bounced** (550 5.1.1, account does not exist) |
+| 2 | `m-032` | `1796997055171138300` | sent |
+| 3 | `m-033` | `1796997059550155000` | **bounced** (550 5.1.1, account does not exist) |
+| 4 | `m-034` | `1796997063410138400` | sent |
+| 5 | `t-002` (tenant welcome) | `1796997067307155000` | sent |
+
+Total: 3 delivered, 2 hard-bounced. Both bounces arrived as "Undelivered Mail Returned to Sender" from `mailer-daemon@mail.zoho.com` (messages `1796997055747` and `1796997063776`); the addresses were not retried or guessed, and the two memberships are marked `BOUNCED` pending corrected addresses from the principal. `m-032` and `m-033` were added without names or unit numbers, and `m-032` uses a work mailbox.
+
+**List structure:** four new members (`m-031`–`m-034`) on `SORALIA`, and one new tenant (`t-002`) on `TENANTS` with a `TENANT` relationship scoped to Soralia Village. All use `consentBasis: LEGITIMATE_INTEREST`, source `request-2026-12-11-batch3`. The first tenant's contact reference was renamed `m-030` → `t-001` in the local database so tenant references match the private tenant register.
