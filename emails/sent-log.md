@@ -585,4 +585,13 @@ Total: 7 sent, 0 failed. All `200 success` at the Zoho send API. Same body as th
 
 Total: 3 delivered, 2 hard-bounced. Both bounces arrived as "Undelivered Mail Returned to Sender" from `mailer-daemon@mail.zoho.com` (messages `1796997055747` and `1796997063776`); the addresses were not retried or guessed, and the two memberships are marked `BOUNCED` pending corrected addresses from the principal. `m-032` and `m-033` were added without names or unit numbers, and `m-032` uses a work mailbox.
 
+**Retry, same day:** two spelling variants were tried at the principal's request and both also hard-bounced (550 5.1.1):
+
+| Ref | Address tried | Message ID | Result |
+|---|---|---|---|
+| `m-031` | `farahsiamango03@…` | `1796997694893155100` | bounced |
+| `m-033` | `letlogonobletshele2018@…` | `1796997698916155300` | bounced |
+
+Both variants are on the global suppression list, and the contacts are annotated "do not try further variants". No further attempts will be made until a confirmed address is supplied.
+
 **List structure:** four new members (`m-031`–`m-034`) on `SORALIA`, and one new tenant (`t-002`) on `TENANTS` with a `TENANT` relationship scoped to Soralia Village. All use `consentBasis: LEGITIMATE_INTEREST`, source `request-2026-12-11-batch3`. The first tenant's contact reference was renamed `m-030` → `t-001` in the local database so tenant references match the private tenant register.
