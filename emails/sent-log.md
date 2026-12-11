@@ -541,3 +541,27 @@ Total: 23 scheduled (1 superseded, 1 resent to corrected address), 0 confirmed d
 `m-022`'s scheduled send (`1796914660869138400`, 2026-12-11 09:00 SAST slot) was addressed to the wrong mailbox (principal corrected the address on 2026-12-11; the original scheduled ID was not found in Outbox or Sent by metadata lookup, so its delivery outcome is unknown). The mailout was resent to the corrected address on 2026-12-11, message `1796978097921138400`, status `success` (Zoho send response). Logged in `emails/private/sent-log.csv` and `emails/private/scheduled-sends.csv`.
 
 **Content:** Pre-SGM newsletter covering (1) water-metering vote / request to postpone Item 9.2 pending Trafalgar answers and vendor comparisons, (2) unlawful automatic handovers not tabled (ultra vires clauses 7.6.8 and 8.6; July resolution extending handover period to three months does not fix aged-debt problem; opposition to receipting fees), (3) interim mandate and unilateral waste-management changes after CSOS 518015, (4) PAIA application on municipal water bill/sub-metering after Water Brigade dissolution, (5) SAPS Muizenberg docket/request for investigation (allegations, no names), (6) Capricorn Green Forum / greening-public-art letter. Includes standing position on legitimate debt collection and timely levy payment. No attachments. Sent individually, no BCC/CC. Signed "Max, assistant to David Lewis". Unsubscribe wording and "not legal advice" disclaimer included.
+
+---
+
+## 2026-12-11 — Pre-SGM newsletter to seven newly added members, and a tenant welcome
+
+**Subject (members):** "Soralia Village Community Action — Pre-SGM newsletter: water, handovers, and accountability"
+**From:** `info@soraliavillagecampaign.org.za`
+**Sent:** 2026-12-11, immediately (not scheduled), individually, no BCC/CC, no attachments.
+
+| # | Recipient | Message ID | Status |
+|---|---|---|---|
+| 1 | `m-023` | `1796990829275155300` | sent |
+| 2 | `m-024` | `1796990832909138400` | sent |
+| 3 | `m-025` | `1796990835869155100` | sent |
+| 4 | `m-026` | `1796990838746138400` | sent |
+| 5 | `m-027` | `1796990841700155000` | sent |
+| 6 | `m-028` | `1796990844920138300` | sent |
+| 7 | `m-029` | `1796990847876138400` | sent |
+
+Total: 7 sent, 0 failed. All `200 success` at the Zoho send API. Same body as the 11 Dec newsletter above.
+
+**Tenant welcome:** `t-001`, subject "Soralia Village Community Action — welcome to the tenants list", message `1796990887763155300`, status `success`. Templates: `emails/tenant-welcome.txt` / `.html`. Explains that the tenants list is separate from the members' (owners') list, invites participation in the Capricorn Greening & Public Art Forum and other community activities, and states that members' governance correspondence (SGM, CSOS, levy/debt-collection) is not sent to tenants.
+
+**List structure:** a `TENANTS` list was added to the `MailingList` enum in the private ops repo (`campaign/db`), migration `20261211120350_add_tenants_list`. `t-001` holds a `TENANT` relationship scoped to Soralia Village. Seven new members (`m-023`–`m-029`) are on `SORALIA`/`ACTIVE` with `consentBasis: LEGITIMATE_INTEREST` and source `request-2026-12-11`, matching the 10 Dec additions.
