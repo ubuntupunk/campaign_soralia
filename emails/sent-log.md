@@ -594,4 +594,18 @@ Total: 3 delivered, 2 hard-bounced. Both bounces arrived as "Undelivered Mail Re
 
 Both variants are on the global suppression list, and the contacts are annotated "do not try further variants". No further attempts will be made until a confirmed address is supplied.
 
+---
+
+## 2026-12-14 — Pre-SGM newsletter re-sent to one member who reported non-receipt
+
+**Subject:** "Soralia Village Community Action — Pre-SGM newsletter: water, handovers, and accountability" (unchanged)
+**From:** `info@soraliavillagecampaign.org.za`
+**Sent:** 2026-12-14, immediately, one recipient, no BCC/CC, no attachments.
+
+| # | Recipient | Message ID | Status |
+|---|---|---|---|
+| 1 | `m-007` | `1797250452069155100` | sent (in Sent folder, status 1, no bounce) |
+
+`m-007` was recorded as delivered on 11 Dec (message `1796972400393149400`, Zoho `mailDeliveryStatus: success`), but the member reports never receiving it — most likely filtered to Spam or Promotions. The re-send keeps the same subject and body and adds one italic line after the salutation asking the member to mark it "Not spam" and add the campaign address to contacts. This message ID is distinct from the original, so the same content filter cannot deduplicate it.
+
 **List structure:** four new members (`m-031`–`m-034`) on `SORALIA`, and one new tenant (`t-002`) on `TENANTS` with a `TENANT` relationship scoped to Soralia Village. All use `consentBasis: LEGITIMATE_INTEREST`, source `request-2026-12-11-batch3`. The first tenant's contact reference was renamed `m-030` → `t-001` in the local database so tenant references match the private tenant register.
