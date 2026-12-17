@@ -609,3 +609,19 @@ Both variants are on the global suppression list, and the contacts are annotated
 `m-007` was recorded as delivered on 11 Dec (message `1796972400393149400`, Zoho `mailDeliveryStatus: success`), but the member reports never receiving it — most likely filtered to Spam or Promotions. The re-send keeps the same subject and body and adds one italic line after the salutation asking the member to mark it "Not spam" and add the campaign address to contacts. This message ID is distinct from the original, so the same content filter cannot deduplicate it.
 
 **List structure:** four new members (`m-031`–`m-034`) on `SORALIA`, and one new tenant (`t-002`) on `TENANTS` with a `TENANT` relationship scoped to Soralia Village. All use `consentBasis: LEGITIMATE_INTEREST`, source `request-2026-12-11-batch3`. The first tenant's contact reference was renamed `m-030` → `t-001` in the local database so tenant references match the private tenant register.
+
+---
+
+## 2026-12-17 — CoCT enquiry on flow-through of City benefits to bulk-account community schemes
+
+**Subject:** "Soralia Village HOA — enquiry: flow-through of City benefits to a community scheme / bulk municipal account"
+**From:** `info@soraliavillagecampaign.org.za`
+**To:** City of Cape Town Revenue / Indigent & Rebates Unit (`Indigent.Relief@capetown.gov.za`)
+**Cc:** Ward 45 Councillor (`Mandy.Marr@capetown.gov.za`)
+**Sent:** 2026-12-17, immediately. No attachments.
+
+| # | Recipient (role) | Message ID | Status |
+|---|---|---|---|
+| 1 | CoCT Revenue / Indigent & Rebates Unit (Cc Ward 45 Councillor) | `1797491828859138400` | sent (`200 success`) |
+
+Signed "David Robert Lewis, Chairperson, Soralia Village Community Action (SVCA)". Asked for the City's policy on flow-through of benefits to schemes on bulk municipal accounts, the POPIA-safe outcome-only process (no bank/income/medical documents to HOA), anonymised bulk-credit schedules, residency/bulk-meter linkage confirmation limited to non-financial facts, and the current application/renewal/contact route. No resident personal information included. Unredacted record in `emails/private/outreach-log.csv`.
