@@ -671,6 +671,9 @@ Content: response to SGM minutes/chairing account (process objection; signed+sec
 | 30 | m-029 | `1797582773670138300` | sent (`200 success`) |
 | 31 | m-032 | `1797582777960155000` | sent (`200 success`) |
 | 32 | m-034 | `1797582782102138300` | sent (`200 success`) |
-| 33 | m-035 | `1797606655498138400` | sent (`200 success`) | (added 2026-12-18; name/unit pending)
+| 33 | m-035 | `1797606655498138400` | bounced (wrong address; corrected) | (added 2026-12-18; name/unit pending)
+| 34 | m-035 | `1797625194980155300` | sent (`200 success`) | corrected address (lasamaai@yahoo.com); old wrong address suppressed
 
 Unredacted record in `emails/private/sent-log.csv`.
+
+**Post-send updates (2026-12-18):** m-013 unsubscribed (opt-out recorded, address suppressed; do not mail). m-035 original address bounced; corrected address used for resend (old wrong address suppressed).
