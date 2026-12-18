@@ -676,4 +676,43 @@ Content: response to SGM minutes/chairing account (process objection; signed+sec
 
 Unredacted record in `emails/private/sent-log.csv`.
 
-**Post-send updates (2026-12-18):** m-013 unsubscribed (opt-out recorded, address suppressed; do not mail). m-035 original address bounced; corrected address used for resend (old wrong address suppressed).
+**Post-send updates (2026-12-18):**
+**Correction (2026-12-18): the initial send did go out.** A first pass appeared to fail because local shell startup text polluted the Composio output, so it was treated as unsent and the batch was sent again. Zoho Sent confirms two copies of this newsletter reached each of the 32 original member mailboxes. First-pass message IDs (by ref):
+
+| Member ref | Message ID | Status |
+|---|---|---|
+| m-001 | `1797582473025138300` | sent (`200 success`) — duplicate |
+| m-002 | `1797582477134138300` | sent (`200 success`) — duplicate |
+| m-003 | `1797582482374155000` | sent (`200 success`) — duplicate |
+| m-004 | `1797582486413138300` | sent (`200 success`) — duplicate |
+| m-005 | `1797582491355138300` | sent (`200 success`) — duplicate |
+| m-006 | `1797582496184155300` | sent (`200 success`) — duplicate |
+| m-007 | `1797582500393155000` | sent (`200 success`) — duplicate |
+| m-008 | `1797582504264138400` | sent (`200 success`) — duplicate |
+| m-009 | `1797582508844138300` | sent (`200 success`) — duplicate |
+| m-010 | `1797582512634155300` | sent (`200 success`) — duplicate |
+| m-011 | `1797582517329138300` | sent (`200 success`) — duplicate |
+| m-012 | `1797582521212138300` | sent (`200 success`) — duplicate |
+| m-013 | `1797582525224155300` | sent (`200 success`) — duplicate |
+| m-014 | `1797582529137155300` | sent (`200 success`) — duplicate |
+| m-015 | `1797582533877155300` | sent (`200 success`) — duplicate |
+| m-016 | `1797582537722138400` | sent (`200 success`) — duplicate |
+| m-016 | `1797582541787155100` | sent (`200 success`) — duplicate |
+| m-017 | `1797582545740155000` | sent (`200 success`) — duplicate |
+| m-018 | `1797582549748155300` | sent (`200 success`) — duplicate |
+| m-019 | `1797582553965138300` | sent (`200 success`) — duplicate |
+| m-020 | `1797582558722155100` | sent (`200 success`) — duplicate |
+| m-021 | `1797582563011138400` | sent (`200 success`) — duplicate |
+| m-022 | `1797582566934138300` | sent (`200 success`) — duplicate |
+| m-023 | `1797582571215155100` | sent (`200 success`) — duplicate |
+| m-024 | `1797582575134155000` | sent (`200 success`) — duplicate |
+| m-025 | `1797582579065138300` | sent (`200 success`) — duplicate |
+| m-026 | `1797582583389155000` | sent (`200 success`) — duplicate |
+| m-027 | `1797582587261155100` | sent (`200 success`) — duplicate |
+| m-028 | `1797582591382155100` | sent (`200 success`) — duplicate |
+| m-029 | `1797582595306155000` | sent (`200 success`) — duplicate |
+| m-032 | `1797582599557138400` | sent (`200 success`) — duplicate |
+| m-034 | `1797582605526155300` | sent (`200 success`) — duplicate |
+
+No members were missed; the issue was a duplicate, not a failed delivery. Unredacted record in `emails/private/sent-log.csv`.
+ m-013 unsubscribed (opt-out recorded, address suppressed; do not mail). m-035 original address bounced; corrected address used for resend (old wrong address suppressed).
