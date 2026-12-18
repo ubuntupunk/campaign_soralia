@@ -633,7 +633,7 @@ Signed "David Robert Lewis, Chairperson, Soralia Village Community Action (SVCA)
 **Subject:** "Soralia Village Community Action — After the SGM: minutes, water figures, and City benefit pass-through"
 **From:** `info@soraliavillagecampaign.org.za`
 **Sent:** 2026-12-18, immediately. No attachments. No BCC/CC. Individual sends only.
-**Audience:** SORALIA ACTIVE members only (30 households / 32 mailboxes: m-001–m-029, m-032, m-034; m-016 sent to both household addresses). Excluded: tenants (t-001, t-002), EXTERNAL, bounced/suppressed (m-031, m-033), placeholder (m-901).
+**Audience:** SORALIA ACTIVE members only (30 households / 32 mailboxes: m-001–m-029, m-032, m-034; m-016 sent to both household addresses). Excluded: tenants (t-001, t-002), EXTERNAL, bounced/suppressed (m-031, m-033), placeholder (m-901). m-035 added after the initial send and sent the same newsletter (33 mailboxes total).
 
 Content: response to SGM minutes/chairing account (process objection; signed+seconded resolution sent to Trafalgar before meeting, in hand at objection, available on request; will write to Trafalgar demanding retraction/correction); water-figures breakdown (40% under-recovery / 60% not paying reported at SGM — needs breakdown into lawful City benefit pass-through, leaks/billing errors, or deliberate bypass/non-payment); link to published draft municipal rebate pass-through policy (`/municipal-rebate-policy.html`); 18 votes/no seat/campaign continues. Includes unsubscribe wording and "not legal advice" disclaimer. Signed "Max, assistant to David Lewis".
 
@@ -671,5 +671,6 @@ Content: response to SGM minutes/chairing account (process objection; signed+sec
 | 30 | m-029 | `1797582773670138300` | sent (`200 success`) |
 | 31 | m-032 | `1797582777960155000` | sent (`200 success`) |
 | 32 | m-034 | `1797582782102138300` | sent (`200 success`) |
+| 33 | m-035 | `1797606655498138400` | sent (`200 success`) | (added 2026-12-18; name/unit pending)
 
 Unredacted record in `emails/private/sent-log.csv`.
