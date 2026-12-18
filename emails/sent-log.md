@@ -625,3 +625,51 @@ Both variants are on the global suppression list, and the contacts are annotated
 | 1 | CoCT Revenue / Indigent & Rebates Unit (Cc Ward 45 Councillor) | `1797491828859138400` | sent (`200 success`) |
 
 Signed "David Robert Lewis, Chairperson, Soralia Village Community Action (SVCA)". Asked for the City's policy on flow-through of benefits to schemes on bulk municipal accounts, the POPIA-safe outcome-only process (no bank/income/medical documents to HOA), anonymised bulk-credit schedules, residency/bulk-meter linkage confirmation limited to non-financial facts, and the current application/renewal/contact route. No resident personal information included. Unredacted record in `emails/private/outreach-log.csv`.
+
+---
+
+## 2026-12-18 — Post-SGM newsletter (minutes/process objection, water figures, City benefit pass-through)
+
+**Subject:** "Soralia Village Community Action — After the SGM: minutes, water figures, and City benefit pass-through"
+**From:** `info@soraliavillagecampaign.org.za`
+**Sent:** 2026-12-18, immediately. No attachments. No BCC/CC. Individual sends only.
+**Audience:** SORALIA ACTIVE members only (30 households / 32 mailboxes: m-001–m-029, m-032, m-034; m-016 sent to both household addresses). Excluded: tenants (t-001, t-002), EXTERNAL, bounced/suppressed (m-031, m-033), placeholder (m-901).
+
+Content: response to SGM minutes/chairing account (process objection; signed+seconded resolution sent to Trafalgar before meeting, in hand at objection, available on request; will write to Trafalgar demanding retraction/correction); water-figures breakdown (40% under-recovery / 60% not paying reported at SGM — needs breakdown into lawful City benefit pass-through, leaks/billing errors, or deliberate bypass/non-payment); link to published draft municipal rebate pass-through policy (`/municipal-rebate-policy.html`); 18 votes/no seat/campaign continues. Includes unsubscribe wording and "not legal advice" disclaimer. Signed "Max, assistant to David Lewis".
+
+| # | Member ref | Message ID | Status |
+|---|---|---|---|
+| 1 | m-001 | `1797582650108155000` | sent (`200 success`) |
+| 2 | m-002 | `1797582654001155000` | sent (`200 success`) |
+| 3 | m-003 | `1797582657869155300` | sent (`200 success`) |
+| 4 | m-004 | `1797582662151155300` | sent (`200 success`) |
+| 5 | m-005 | `1797582666583155100` | sent (`200 success`) |
+| 6 | m-006 | `1797582673383155300` | sent (`200 success`) |
+| 7 | m-007 | `1797582677237138400` | sent (`200 success`) |
+| 8 | m-008 | `1797582681304138400` | sent (`200 success`) |
+| 9 | m-009 | `1797582685254138300` | sent (`200 success`) |
+| 10 | m-010 | `1797582689621138300` | sent (`200 success`) |
+| 11 | m-011 | `1797582693662155300` | sent (`200 success`) |
+| 12 | m-012 | `1797582697616155100` | sent (`200 success`) |
+| 13 | m-013 | `1797582701853155300` | sent (`200 success`) |
+| 14 | m-014 | `1797582705844155000` | sent (`200 success`) |
+| 15 | m-015 | `1797582710241155100` | sent (`200 success`) |
+| 16 | m-016 | `1797582714806138300` | sent (`200 success`) |
+| 17 | m-016 | `1797582718633155100` | sent (`200 success`) |
+| 18 | m-017 | `1797582722494155100` | sent (`200 success`) |
+| 19 | m-018 | `1797582727193155300` | sent (`200 success`) |
+| 20 | m-019 | `1797582731288155300` | sent (`200 success`) |
+| 21 | m-020 | `1797582735280155000` | sent (`200 success`) |
+| 22 | m-021 | `1797582739263155100` | sent (`200 success`) |
+| 23 | m-022 | `1797582743177155300` | sent (`200 success`) |
+| 24 | m-023 | `1797582747029155100` | sent (`200 success`) |
+| 25 | m-024 | `1797582752166155100` | sent (`200 success`) |
+| 26 | m-025 | `1797582756895155300` | sent (`200 success`) |
+| 27 | m-026 | `1797582760971155100` | sent (`200 success`) |
+| 28 | m-027 | `1797582765058138400` | sent (`200 success`) |
+| 29 | m-028 | `1797582768818138400` | sent (`200 success`) |
+| 30 | m-029 | `1797582773670138300` | sent (`200 success`) |
+| 31 | m-032 | `1797582777960155000` | sent (`200 success`) |
+| 32 | m-034 | `1797582782102138300` | sent (`200 success`) |
+
+Unredacted record in `emails/private/sent-log.csv`.
